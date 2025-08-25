@@ -1,0 +1,28 @@
+# Arquivos de documentação detalhada
+README.md
+COMPARACAO_VERSOES.md
+IMAGENS_UTILIZADAS.md
+
+# Versão alternativa com tabelas
+email-table-version.html
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos de backup
+*.bak
+*.backup
